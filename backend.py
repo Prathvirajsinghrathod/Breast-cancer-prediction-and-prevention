@@ -14,9 +14,6 @@ from datetime import datetime
 
 app=Flask(__name__)
 
-app.config['SECRET_KEY']='epics-cancer'
-app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://postgres:kmnx9492@localhost:5433/cancer_db'
-app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
 db = SQLAlchemy(app)
 login_manager = LoginManager(app)
