@@ -15,7 +15,7 @@ Prevention & symptoms resources — dedicated pages with educational content to 
 Simple web dashboard — landing page, dashboard, analyzer, and report views built with Flask templates.
 
 
-
+Project Structure
 
 Breast-cancer-prediction-and-prevention/
 ├── backend.py            # Flask app: routes, auth, DB models, prediction logic
@@ -23,3 +23,12 @@ Breast-cancer-prediction-and-prevention/
 ├── templates/             # HTML templates (landing, login, signup, analyzer, result, etc.)
 ├── static/                # CSS and static assets
 └── .github/workflows/     # CI configuration
+
+
+Usage
+
+Navigate to http://localhost:8000 and sign up for an account.
+Log in and go to the dashboard.
+Open the Analyzer, upload a scan image, and submit.
+View your risk result and recommendation.
+Check the History page anytime to review past reports, or visit Prevention and Symptoms for educational resources.
