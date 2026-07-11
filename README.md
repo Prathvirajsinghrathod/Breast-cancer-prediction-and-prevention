@@ -15,11 +15,7 @@ Prevention & symptoms resources — dedicated pages with educational content to 
 Simple web dashboard — landing page, dashboard, analyzer, and report views built with Flask templates.
 
 
-Tech Stack
 
-LayerTechnologyBackendPython, FlaskMachine LearningTensorFlow / Keras, EfficientNetB3 (transfer learning)DatabaseSQLAlchemy (Flask-SQLAlchemy)AuthFlask-Login, Werkzeug securityFrontendHTML, CSS (Jinja2 templates)
-
-Project Structure
 
 Breast-cancer-prediction-and-prevention/
 ├── backend.py            # Flask app: routes, auth, DB models, prediction logic
